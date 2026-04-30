@@ -6,7 +6,6 @@ export const AcercaDeScreen = () => {
   return (
     <ScrollView style={acercaDeStyles.container}>
       <View style={acercaDeStyles.hero}>
-        <Text style={acercaDeStyles.appEmoji}>🛒</Text>
         <Text style={acercaDeStyles.appName}>Catálogo Tech v1.0</Text>
         <Text style={acercaDeStyles.appSub}>
           App de demostración React Native
@@ -15,8 +14,8 @@ export const AcercaDeScreen = () => {
 
       <View style={acercaDeStyles.card}>
         <Text style={acercaDeStyles.sectionTitle}>Integrantes</Text>
-        <InfoRow label="Integrante 1" value="Ana García" />
-        <InfoRow label="Integrante 2" value="Luis Torres" />
+        <InfoRow label="Integrante 1" value="Dayana N. Castillo M." />
+        <InfoRow label="Integrante 2" value="Geovanna E. Velasco P." />
       </View>
 
       <View style={acercaDeStyles.card}>

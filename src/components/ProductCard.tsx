@@ -17,9 +17,6 @@ export const ProductCard = ({ product, onPress }: Props) => {
         <Text style={productCardStyles.description} numberOfLines={1}>
           {product.description}
         </Text>
-        <View style={productCardStyles.badge}>
-          <Text style={productCardStyles.badgeText}>{product.category}</Text>
-        </View>
       </View>
       <Text style={productCardStyles.arrow}>›</Text>
     </TouchableOpacity>

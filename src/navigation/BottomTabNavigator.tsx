@@ -2,8 +2,8 @@ import React from 'react';
 import { createBottomTabNavigator } from '@react-navigation/bottom-tabs';
 import { Text } from 'react-native';
 import { CatalogoStack } from './CatalogoStack';
-import { AcercaDeScreen } from '../screens/AcercaDeScreen';
 import { RootTabParamList } from './typesNavigation';
+import { AcercaDeScreen } from '../screens/AcercaDeScreen';
 
 const Tab = createBottomTabNavigator<RootTabParamList>();
 
@@ -33,7 +33,7 @@ export const BottomTabNavigator = () => {
         options={{
           tabBarLabel: 'Catálogo',
           tabBarIcon: ({ color }) => (
-            <Text style={{ fontSize: 20, color }}>🛍️</Text>
+            <Text style={{ fontSize: 20, color }}>🏷️</Text>
           ),
         }}
       />
