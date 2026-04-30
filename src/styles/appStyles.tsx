@@ -11,7 +11,7 @@ export const listaStyles = StyleSheet.create({
     paddingBottom: 10,
   },
   title: {
-    fontSize: 28,
+    fontSize: 20,
     fontWeight: '800',
     color: '#111827',
   },
@@ -80,11 +80,9 @@ export const detalleStyles = StyleSheet.create({
     backgroundColor: '#F3F4F6',
   },
   hero: {
-    backgroundColor: '#4F46E5',
+    backgroundColor: '#000000',
     paddingVertical: 36,
     alignItems: 'center',
-    borderBottomLeftRadius: 32,
-    borderBottomRightRadius: 32,
   },
   emoji: {
     fontSize: 80,
@@ -159,10 +157,10 @@ export const detalleStyles = StyleSheet.create({
   btnSecondary: {
     backgroundColor: '#fff',
     borderWidth: 2,
-    borderColor: '#4F46E5',
+    borderColor: '#000000',
   },
   btnSecondaryText: {
-    color: '#4F46E5',
+    color: '#000000',
     fontSize: 16,
     fontWeight: '700',
   },
@@ -174,11 +172,9 @@ export const acercaDeStyles = StyleSheet.create({
     backgroundColor: '#F3F4F6',
   },
   hero: {
-    backgroundColor: '#4F46E5',
+    backgroundColor: '#000000',
     paddingVertical: 36,
     alignItems: 'center',
-    borderBottomLeftRadius: 32,
-    borderBottomRightRadius: 32,
     marginBottom: 16,
   },
   appEmoji: {

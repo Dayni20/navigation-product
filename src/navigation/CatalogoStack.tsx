@@ -11,7 +11,7 @@ export const CatalogoStack = () => {
     <Stack.Navigator
       initialRouteName="Lista"
       screenOptions={{
-        headerStyle: { backgroundColor: '#4F46E5' },
+        headerStyle: { backgroundColor: '#000000' },
         headerTintColor: '#fff',
         headerTitleStyle: { fontWeight: 'bold' },
       }}
@@ -19,7 +19,7 @@ export const CatalogoStack = () => {
       <Stack.Screen
         name="Lista"
         component={ListaScreen}
-        options={{ title: 'Catálogo' }}
+        options={{ title: '⚡ Tech UIsrael' }}
       />
       <Stack.Screen
         name="Detalle"
